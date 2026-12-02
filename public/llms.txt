@@ -4,7 +4,7 @@
 
 Cada página de esta web tiene versión en markdown: añade `index.md` a su URL (por ejemplo, https://www.tuwebpor99.es/index.md).
 
-Contacto: formulario de https://www.tuwebpor99.es/contacto/ o info@tuwebpor99.es. No atendemos por teléfono ni por WhatsApp: te contactamos nosotros.
+Contacto: formulario de https://www.tuwebpor99.es/contacto/, info@tuwebpor99.es o el botón «Te llamamos» de la web (dejas tu teléfono y te llamamos). No publicamos teléfono ni WhatsApp: te contactamos nosotros.
 
 ## Páginas principales
 
