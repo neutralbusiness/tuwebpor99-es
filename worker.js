@@ -1,3 +1,4 @@
+const __minus = (s) => s.replace(/(%[0-9a-fA-F]{2})|[A-Z]+/g, (m, e) => (e ? e.toUpperCase() : m.toLowerCase()));
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -16,7 +17,7 @@ export default {
       let ruta = url.pathname;
       if (ruta.endsWith("/index.html")) ruta = ruta.slice(0, -10);
       if (!/\.[a-z0-9]{1,5}$/i.test(ruta) && !ruta.endsWith("/")) ruta += "/";
-      if (!/\.[a-z0-9]{1,5}$/i.test(ruta)) ruta = ruta.toLowerCase();
+      if (!/\.[a-z0-9]{1,5}$/i.test(ruta)) ruta = __minus(ruta);
       if (ruta !== url.pathname) {
         url.pathname = ruta;
         return Response.redirect(url.toString(), 301);
