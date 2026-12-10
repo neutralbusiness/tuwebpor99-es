@@ -99,7 +99,7 @@
     '<input type="text" name="empresa_web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">' +
     '<label class="tl-rgpd"><input type="checkbox" name="rgpd" required><span>' + T.rgpd + "</span></label>" +
     '<div class="tl-msg" role="alert"></div>' +
-    '<button type="submit" class="tl-send">' + ICO + T.enviar + "</button></form>" +
+    '<button type="submit" class="tl-send">' + ICO + T.enviar + "</button><p class=nb-rc>Protegido por reCAPTCHA: se aplican la <a href=https://policies.google.com/privacy target=_blank rel=noopener>Política de privacidad</a> y las <a href=https://policies.google.com/terms target=_blank rel=noopener>Condiciones del servicio</a> de Google.</p></form>" +
     '<div class="tl-ok" role="status"><div>✓</div><p>' + T.ok + "</p></div></div>";
   d.body.appendChild(m);
 
@@ -226,3 +226,7 @@
   addEventListener("scroll", actualizar, { passive: true });
   actualizar();
 })();
+
+/* reCAPTCHA: distintivo oculto y aviso de Google dentro del formulario, como permite Google
+   (developers.google.com/recaptcha/docs/faq). Antes el botón tapaba el distintivo. */
+(function(){var s=document.createElement("style");s.id="nb-rc-css";s.textContent=".grecaptcha-badge{visibility:hidden!important}.nb-rc{margin:.7em 0 0!important;font-size:.75rem!important;line-height:1.45!important;color:#6b7280!important;text-align:center}.nb-rc a{color:inherit!important;text-decoration:underline}";(document.head||document.documentElement).appendChild(s);})();
