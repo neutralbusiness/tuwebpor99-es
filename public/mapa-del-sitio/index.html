@@ -142,14 +142,16 @@
 <script defer src="https://panel.neutralb.es/consent.js"></script>
 <script defer src="https://panel.neutralb.es/track.js"></script>
 <link rel="alternate" hreflang="es" href="https://www.tuwebpor99.es/mapa-del-sitio/"><link rel="alternate" hreflang="en" href="https://www.tuwebpor99.es/en/site-map/"><style id="nbmapa-css">
-.nbmapa{--mc:#1f3a5f;--mt:color-mix(in srgb,var(--mc) 9%,#fff);--ml:rgba(120,120,130,.25);--mg:#5f6670;padding:clamp(24px,4vw,48px) 0 clamp(40px,6vw,72px);color:inherit}
+.nbmapa{--mb:#fff;--mi:#111;--mc:#1f3a5f;--mt:color-mix(in srgb,var(--mc) 9%,#fff);--ml:rgba(120,120,130,.25);--mg:#5f6670;padding:clamp(24px,4vw,48px) 0 clamp(40px,6vw,72px);color:inherit}
+.nbmapa--oscuro{--mb:rgba(255,255,255,.07);--mi:#fff;--mt:rgba(255,255,255,.08);--ml:rgba(255,255,255,.22);--mg:rgba(255,255,255,.68)}
+.nbmapa--oscuro .mp-q input::placeholder{color:rgba(255,255,255,.5)}
 .nbmapa-in{width:min(1240px,100%);margin:0 auto;padding:0 clamp(16px,4vw,32px);box-sizing:border-box}
 .nbmapa h1{margin:0 0 .5rem}
 .nbmapa .nbmapa-intro{margin:0 0 1.5rem;color:var(--mg);max-width:70ch;font-size:1.05rem}
 .nbmapa h2{font-family:var(--mf,inherit);letter-spacing:normal;text-transform:none}
 .nbmapa .mp-h{font-size:1.35rem;margin:0 0 .9rem}
 .nbmapa .mp-t{list-style:none;margin:0 0 2rem;padding:0;display:grid;gap:.6rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
-.nbmapa .mp-t a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:52px;padding:.7rem 1.15rem;border:1px solid var(--ml);border-radius:999px;background:#fff;color:inherit;font-weight:600;text-decoration:none;box-sizing:border-box}
+.nbmapa .mp-t a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:52px;padding:.7rem 1.15rem;border:1px solid var(--ml);border-radius:999px;background:var(--mb);color:inherit;font-weight:600;text-decoration:none;box-sizing:border-box}
 .nbmapa .mp-t a:hover{border-color:var(--mc);color:var(--mc)}
 .nbmapa .mp-t span{color:var(--mc)}
 .nbmapa .mp-cifras{background:var(--mt);border-radius:16px;padding:1.25rem 1.5rem;margin:0 0 2rem}
@@ -159,7 +161,7 @@
 .nbmapa .mp-cifras dt{font-size:.9rem}
 .nbmapa .mp-barra{display:grid;gap:1rem;margin-bottom:1.5rem}
 .nbmapa .mp-q span{display:block;margin-bottom:6px;font-size:.9rem;font-weight:600}
-.nbmapa .mp-q input{width:100%;min-height:48px;padding:.6rem 1rem;border:1px solid var(--ml);border-radius:12px;font:inherit;background:#fff;color:#111;box-sizing:border-box}
+.nbmapa .mp-q input{width:100%;min-height:48px;padding:.6rem 1rem;border:1px solid var(--ml);border-radius:12px;font:inherit;background:var(--mb);color:var(--mi);box-sizing:border-box}
 .nbmapa .mp-q input:focus{outline:2px solid var(--mc);outline-offset:1px}
 .nbmapa .mp-indice ul{display:flex;flex-wrap:wrap;gap:0 1.25rem;list-style:none;margin:0;padding:0;font-size:.92rem}
 .nbmapa .mp-indice a{display:inline-flex;align-items:center;min-height:44px;color:var(--mc)}
@@ -216,7 +218,7 @@
 (function(){var raiz=document.querySelector(".nbmapa");if(!raiz)return;
 try{var cands=[].slice.call(document.querySelectorAll("header a, header button, .btn, .button, [class*=btn]")).filter(function(e){return !raiz.contains(e)});var col="";for(var i=0;i<cands.length&&!col;i++){var c=getComputedStyle(cands[i]).backgroundColor,m=c.match(/\d+(\.\d+)?/g);if(m&&(m.length<4||+m[3]>.5)){var r=+m[0],g=+m[1],b=+m[2],lum=(r*299+g*587+b*114)/1000,sat=Math.max(r,g,b)-Math.min(r,g,b);if(lum<200&&lum>25&&sat>30)col=c}}
 if(!col){var a=document.querySelector("footer a, main a");var ca=a&&getComputedStyle(a).color;if(ca){var n=ca.match(/\d+/g);if(n&&Math.max(+n[0],+n[1],+n[2])-Math.min(+n[0],+n[1],+n[2])>30)col=ca}}
-if(col)raiz.style.setProperty("--mc",col);var h1=raiz.querySelector("h1");if(h1)raiz.style.setProperty("--mf",getComputedStyle(h1).fontFamily)}catch(e){}
+var lumDe=function(c){var m=(c||"").match(/\d+(\.\d+)?/g);return m?(+m[0]*299+ +m[1]*587+ +m[2]*114)/1000:255};var el=raiz,fondo="";while(el&&!fondo){var bg=getComputedStyle(el).backgroundColor,mm=bg.match(/\d+(\.\d+)?/g);if(mm&&(mm.length<4||+mm[3]>.5))fondo=bg;el=el.parentElement}var oscuro=fondo&&lumDe(fondo)<110;if(oscuro){raiz.classList.add("nbmapa--oscuro");if(!col||lumDe(col)<120){var tx=getComputedStyle(raiz).color;col=lumDe(tx)>150?tx:"#ffffff"}}if(col)raiz.style.setProperty("--mc",col);var h1=raiz.querySelector("h1");if(h1)raiz.style.setProperty("--mf",getComputedStyle(h1).fontFamily)}catch(e){}
 var q=document.getElementById("mp-q"),vacio=document.getElementById("mp-vacio");
 var norm=function(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")};
 function filtrar(){var v=norm(q.value),vis=0;raiz.querySelectorAll(".mp-l li").forEach(function(li){li.hidden=false});
@@ -226,7 +228,7 @@ if(q)q.addEventListener("input",filtrar);
 var pref="",todos=["en"],ya={};raiz.querySelectorAll("a[href]").forEach(function(a){ya[a.getAttribute("href")]=1});
 function enIdioma(p){var s=p.split("/")[1];return pref?p.indexOf(pref+"/")===0:todos.indexOf(s)<0}
 function leer(u,prof){return fetch(u,{credentials:"omit"}).then(function(r){return r.ok?r.text():""}).then(function(x){var locs=[].map.call(x.match(/<loc>[^<]+<\/loc>/g)||[],function(m){return m.replace(/<\/?loc>/g,"").trim()});var hijos=locs.filter(function(l){return /\.xml$/i.test(l)});return Promise.all(prof<2?hijos.map(function(h){try{return leer(new URL(h).pathname,prof+1)}catch(e){return []}}):[]).then(function(rs){return locs.filter(function(l){return !/\.xml$/i.test(l)}).concat([].concat.apply([],rs))})}).catch(function(){return []})}
-leer("/sitemap.xml",0).then(function(locs){var sec=document.getElementById("mapa-novedades"),ul=sec.querySelector("ul"),k=0;locs.forEach(function(l){var p;try{p=decodeURI(new URL(l,location.origin).pathname)}catch(e){return}if(ya[p]||ya[p+"/"]||ya[p.replace(/\/$/,"")]||!enIdioma(p)||/mapa-del-sitio|mapa-del-lloc|mapa-do-site|site-map/.test(p))return;ya[p]=1;var s=p.split("/").filter(Boolean).pop()||"";var t=s.replace(/\.html$/,"").replace(/[-_]+/g," ");t=t.charAt(0).toUpperCase()+t.slice(1);var li=document.createElement("li");li.setAttribute("data-t",(t+" "+p).toLowerCase());li.innerHTML='<div class="mp-n"><a class="mp-a"></a><span class="mp-u"></span></div>';li.querySelector("a").href=p;li.querySelector("a").textContent=t;li.querySelector(".mp-u").textContent=p;ul.appendChild(li);k++});if(k){sec.hidden=false;sec.querySelector(".mp-c").textContent=k}})})();
+leer("/sitemap.xml",0).then(function(locs){var sec=document.getElementById("mapa-novedades"),ul=sec.querySelector("ul"),k=0;locs.forEach(function(l){var p;try{p=decodeURI(new URL(l,location.origin).pathname)}catch(e){return}if(ya[p]||ya[p+"/"]||ya[p.replace(/\/$/,"")]||!enIdioma(p)||/mapa-del-sitio|mapa-del-lloc|plan-du-site|mapa-do-site|site-map/.test(p))return;ya[p]=1;var s=p.split("/").filter(Boolean).pop()||"";var t=s.replace(/\.html$/,"").replace(/[-_]+/g," ");t=t.charAt(0).toUpperCase()+t.slice(1);var li=document.createElement("li");li.setAttribute("data-t",(t+" "+p).toLowerCase());li.innerHTML='<div class="mp-n"><a class="mp-a"></a><span class="mp-u"></span></div>';li.querySelector("a").href=p;li.querySelector("a").textContent=t;li.querySelector(".mp-u").textContent=p;ul.appendChild(li);k++});if(k){sec.hidden=false;sec.querySelector(".mp-c").textContent=k}})})();
 </script></main>
 
 <footer>
