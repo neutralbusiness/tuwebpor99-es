@@ -8,5 +8,9 @@
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash",
     "run_worker_first": true
-  }
+  },
+  "ratelimits": [
+    { "name": "RL_ALTA", "namespace_id": "2101", "simple": { "limit": 5, "period": 60 } },
+    { "name": "RL_ESCRITURA", "namespace_id": "2102", "simple": { "limit": 120, "period": 60 } }
+  ]
 }

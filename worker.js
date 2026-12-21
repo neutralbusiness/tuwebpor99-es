@@ -89,6 +89,15 @@ async function contratacion(request, env, url) {
   }
   if (destino === null) return json({ error: "Ruta no válida" }, 404);
 
+  if (request.method !== "GET") {
+    const ip = request.headers.get("cf-connecting-ip") || "";
+    const limite = url.pathname === "/api/solicitud" ? env.RL_ALTA : env.RL_ESCRITURA;
+    if (limite && ip) {
+      const { success } = await limite.limit({ key: ip });
+      if (!success) return json({ error: "Demasiados intentos seguidos. Espera un minuto y vuelve a probar." }, 429);
+    }
+  }
+
   const cabeceras = new Headers({
     "content-type": "application/json",
     "x-worker-secret": env.WORKER_SECRET,
