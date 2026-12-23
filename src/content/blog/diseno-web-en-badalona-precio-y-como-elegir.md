@@ -1,67 +1,74 @@
 ---
-title: "Diseño web en Badalona: precio y cómo elegir"
-metaTitle: "Diseño web en Badalona: precios y cómo elegir"
-metaDescription: "Descubre los factores que influyen en el coste del diseño web en Badalona y cómo seleccionar al profesional adecuado para tu PYME."
-excerpt: "El coste del diseño web en Badalona varía según la complejidad y el tipo de profesional contratado. Te explicamos cómo valorar cada opción para tu PYME."
+title: 'Diseño web en Badalona: precio y cómo elegir'
+metaTitle: 'Diseño web en Badalona: de qué depende el precio y cómo elegir'
+metaDescription: 'Qué encarece una web para un negocio de Badalona, qué gastos se repiten cada año y qué preguntar antes de firmar para que dominio y contenidos sean tuyos.'
+excerpt: 'El precio de una web en Badalona depende de las páginas, los textos, las funciones y lo que se paga cada año. Compara el coste a tres años y exige el dominio a tu nombre.'
 publishDate: 2026-11-21
-author: "Equipo Tuwebpor99"
-category: "consultoría"
-image: "/img/blog-diseno-web-en-badalona-precio-y-como-elegir.webp"
-readTime: 7
+author: Equipo Tuwebpor99
+category: consultoría
+image: /img/blog-diseno-web-en-badalona-precio-y-como-elegir.webp
+readTime: 6
 tags:
-  - "diseño-web"
-  - "badalona"
-  - "consultoría"
-  - "pymes"
+  - diseño web badalona
+  - precio web
+  - contratar web
+  - negocio local
 ---
 
-## ¿Qué determina el precio del diseño web en Badalona?
-El coste no es un número fijo. Depende de varios elementos que solemos ver en la cotización de cualquier proyecto.
+El precio de una web para un negocio de Badalona depende de cuatro cosas: cuántas páginas lleva, quién escribe los textos, si hay que programar algo especial y qué se paga cada año después de publicarla. La cuarta es la que casi nadie pregunta. Y es donde suelen aparecer las sorpresas.
 
-1. **Alcance del proyecto** – Si la web es una simple página estática o una plataforma con tienda online, el trabajo necesario cambia por completo.
-2. **Número de páginas y secciones** – Cada nueva sección implica más horas de diseño y ajustes.
-3. **Funcionalidades especiales** – Formularios de contacto, reservas o sistemas de gestión interna añaden complejidad técnica.
-4. **Diseño personalizado o plantilla** – Una plantilla suele ser más rápida y barata; un diseño a medida requiere bocetos y código propio.
-5. **Optimización SEO y velocidad** – Un proyecto que incluya investigación previa y optimización de imágenes requiere más dedicación.
-6. **Responsividad móvil** – El ajuste del diseño para diferentes tamaños de pantalla exige pruebas adicionales.
-7. **Soporte y mantenimiento** – Algunas propuestas incluyen actualizaciones o copias de seguridad.
+## Lo que de verdad mueve el presupuesto
 
-### Cómo medir el valor real
-Compara la relación de trabajo: un diseñador que ofrece un proceso claro y soporte posterior aporta más que uno que solo entrega un archivo.
+Una frutería de la calle del Mar y una clínica con reservas en línea no piden lo mismo. El primer caso se resuelve con pocas páginas y buenas fotos. El segundo necesita un calendario conectado, avisos por correo y alguien que lo mantenga cuando falle.
 
-## Pasos para elegir al profesional adecuado en Badalona
+| Partida | La abarata | La encarece |
+|---|---|---|
+| Textos | Los traes redactados y ordenados | Hay que entrevistarte y escribirlos |
+| Fotos | Tienes fotos propias decentes | Sesión fotográfica o retoque |
+| Funciones | Formulario y teléfono | Reservas, pagos, conexión con tu programa |
+| Idiomas | Uno | Catalán y castellano bien traducidos |
+| Punto de partida | Web nueva | Migrar una antigua sin perder visitas |
 
-### 1. Define tus objetivos y necesidades
-Antes de buscar a nadie, anota lo que debe hacer la web, como captar clientes o vender productos. Esta lista te sirve para filtrar propuestas.
+Los idiomas merecen una pausa. En Badalona tiene sentido ofrecer catalán y castellano, pero cada idioma es una web entera que hay que revisar. Una traducción automática sin corregir se nota enseguida.
 
-### 2. Investiga a los proveedores locales
-Busca profesionales o pequeñas agencias en Badalona. Revisa su portafolio y verifica que tengan proyectos similares al tuyo.
+## La cuota que viene después
 
-### 3. Pide propuestas detalladas
-Solicita un documento que describa el alcance del trabajo, los plazos de entrega y la modalidad de pagos.
+Toda web tiene gastos recurrentes: el dominio, el alojamiento, el correo y también el mantenimiento. A veces van en una cuota única. Otras, cada uno llega por su lado y con su propia renovación.
 
-### 4. Evalúa la comunicación y el entendimiento
-Durante las reuniones iniciales, observa cómo responden a tus preguntas y si comprenden la realidad de tu PYME.
+Haz esta cuenta: coste del primer año más dos renovaciones. Así comparas una oferta barata de entrada con cuota mensual alta frente a otra que cobra más al principio y casi nada después. El orden de las ofertas cambia a menudo.
 
-### 5. Verifica la experiencia técnica
-Si tu proyecto necesita WordPress o un CRM, pregunta si ya han trabajado con esas herramientas.
+Nuestros importes están publicados en la [página de precios](/precios/), con lo que se paga el primer año y lo que se paga a partir del segundo. Úsalos de referencia aunque acabes contratando a otro.
 
-### 6. Solicita enlaces a proyectos anteriores
-Visita páginas ya publicadas por el proveedor y comprueba su funcionamiento real y diseño.
+## ¿Hace falta que el diseñador sea de Badalona?
 
-### 7. Comprueba la capacidad de adaptación
-El entorno digital cambia a diario. Un buen profesional debe estar al día con las tendencias de accesibilidad y normativa.
+No. Una web se hace perfectamente a distancia.
 
-## Qué esperar después del lanzamiento
+Lo que sí hace falta es que entienda cómo te buscan aquí. Un cerrajero de Llefià recibe búsquedas por barrio y con prisa; un despacho del Centre, consultas que se meditan días. También conviene decidir si vas a trabajar Santa Coloma, Sant Adrià o Montgat, porque cada municipio que atiendas de verdad debería aparecer explicado en la web. Los que no atiendas, fuera. Escribir una lista de veinte pueblos por si acaso no ayuda a nadie.
 
-- **Pruebas de usabilidad** – Comprueba que la web funciona en distintos navegadores y dispositivos.
-- **Capacitación** – Solicita una sesión de formación para el personal que se encargará de actualizar los contenidos.
-- **Métricas de rendimiento** – Revisa el tiempo de carga y la evolución del sitio con el tiempo.
+La cercanía geográfica solo pesa en un caso: cuando quieres que alguien pase por el local a hacer fotos.
 
-## Checklist final antes de firmar
+## Cinco preguntas antes de firmar
 
-- [ ] Alcance completo en la propuesta.
-- [ ] Cronograma realista.
-- [ ] Condiciones de soporte y mantenimiento.
-- [ ] Evidencia de proyectos similares.
-- [ ] Plan de seguimiento postlanzamiento.
+1. **¿A nombre de quién se registra el dominio?** Tiene que ser al tuyo, con tu correo como contacto. Si lo registra el proveedor a su nombre, el día que rompáis puedes quedarte sin dirección web y sin correo.
+2. **¿Qué me llevo si me voy?** Textos, fotos y logotipo deberían ser tuyos por escrito. La web completa se puede trasladar o no según la herramienta con la que esté hecha.
+3. **¿Quién hace los cambios y cómo se piden?** Cambiar un horario no debería costar una semana.
+4. **¿Qué incluyen exactamente los textos legales?** Aviso legal, privacidad y cookies tienen que hablar de tu negocio, no de una empresa genérica.
+5. **¿Qué pasa con la web que ya tengo?** Si cambian las direcciones de las páginas, hay que redirigir las antiguas a las nuevas.
+
+Pide las respuestas por correo. Las de una llamada se olvidan.
+
+## Señales para decir que no
+
+Desconfía de quien garantiza el primer puesto en Google. Nadie controla ese resultado, ni siquiera pagando anuncios.
+
+También es mala señal un portfolio lleno de capturas sin enlace. Pide direcciones reales, ábrelas en el móvil y fíjate en tres detalles: si cargan rápido, si el teléfono se puede pulsar y si los textos dicen algo concreto. Una web bonita con párrafos que servirían para cualquier empresa es una plantilla sin terminar.
+
+Otra pista: que te hablen de diseño durante una hora sin preguntarte qué vendes, a quién y qué trabajo te interesa más.
+
+## Cuándo no la necesitas todavía
+
+Si acabas de abrir, tienes la agenda llena por recomendación y dudas del nombre comercial, espera. Empieza por la [ficha de empresa de Google](https://support.google.com/business/answer/3038177?hl=es), rellénala con fotos y horario, y decide en unos meses.
+
+El momento de la web llega cuando te hacen las mismas preguntas cada semana, cuando quieres que se te conozca por un servicio concreto o cuando pierdes encargos porque no encuentran nada tuyo.
+
+En la página de [diseño web en Badalona](/diseno-web-badalona/) contamos cómo trabajamos la parte local. Llega con una lista de tus servicios, ordenados por lo que más te compensa hacer. Es el mejor punto de partida para cualquier presupuesto, nuestro o ajeno.
